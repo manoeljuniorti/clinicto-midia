@@ -1,3 +1,3 @@
-# saluta-midia
+# clinicto-midia
 
-Imagens públicas usadas nas publicações do Saluta (MJ Tech) no Instagram.
+Imagens públicas usadas nas publicações do ClinicTO no Instagram.
